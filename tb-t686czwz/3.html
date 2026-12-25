@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=390"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer-when-downgrade"><title>TechBlendzz</title><meta property="og:title" content="TechBlendzz"><meta property="og:image" content="https://newdldewdl.github.io/tb-t686czwz/cover.jpg"><style>html{background:#17181b}body{margin:0}p{margin:0;padding:40vh 24px 0;color:#fff;text-align:center;font:600 17px/1.5 -apple-system,"Helvetica Neue",sans-serif}</style></head><body><p id="m" role="status"></p><script>
+(async()=>{const say=t=>{const m=document.getElementById('m');if(m)m.textContent=t};try{
+const k=new URLSearchParams(location.hash.slice(1)).get('k');if(!k)return say('The end of this link is missing. Ask for it again.');
+const slow=setTimeout(()=>say('Opening'),600),b=new Uint8Array(await(await fetch('3.bin')).arrayBuffer());
+const key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)),'AES-GCM',false,['decrypt']);
+const page=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12)},key,b.subarray(12)));
+clearTimeout(slow);document.open();document.write(page);document.close()}catch(e){say('This did not open. Pull down to try again.')}})()</script></body></html>
